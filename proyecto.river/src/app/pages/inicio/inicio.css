@@ -1,0 +1,123 @@
+/* ==============================================
+   ESTILOS DE LA SECCIÓN DE INICIO (HERO)
+   =============================================== */
+.hero-section {
+    background-color: #161616; /* Gris muy oscuro integrado con el resto */
+    background-image: linear-gradient(135deg, rgba(26, 26, 26, 0.95) 0%, rgba(17, 17, 17, 0.95) 100%);
+    min-height: calc(100vh - 70px); /* Ocupa todo el alto de la pantalla restante */
+    display: flex;
+    align-items: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    padding: 40px 0;
+    box-sizing: border-box;
+}
+
+.hero-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    width: 100%;
+}
+
+.hero-content {
+    max-width: 700px; /* Limita el ancho del texto para una lectura cómoda */
+}
+
+/* Título principal */
+.hero-title {
+    color: #ffffff;
+    font-size: 48px;
+    font-weight: 800;
+    line-height: 1.2;
+    margin: 0 0 20px 0;
+}
+
+.hero-title span {
+    color: #e50914; /* Nuestro rojo característico */
+}
+
+/* Subtítulo */
+.hero-subtitle {
+    color: #aaaaaa;
+    font-size: 18px;
+    line-height: 1.6;
+    margin: 0 0 35px 0;
+}
+
+/* Contenedor de Botones */
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+/* Botón Rojo Principal */
+.btn-hero-primary {
+    background-color: #e50914;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 14px 28px;
+    font-size: 16px;
+    font-weight: 600;
+    border-radius: 4px;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.btn-hero-primary:hover {
+    background-color: #b20710;
+    transform: translateY(-2px); /* Pequeño salto hacia arriba */
+}
+
+/* Botón Gris Secundario */
+.btn-hero-secondary {
+    background-color: transparent;
+    color: #ffffff;
+    border: 2px solid #333333;
+    text-decoration: none;
+    padding: 12px 26px; /* Ajustado por el borde de 2px */
+    font-size: 16px;
+    font-weight: 600;
+    border-radius: 4px;
+    transition: border-color 0.3s ease, color 0.3s ease, transform 0.2s ease;
+}
+
+.btn-hero-secondary:hover {
+    border-color: #e50914; /* El borde se ilumina en rojo */
+    color: #e50914;
+    transform: translateY(-2px);
+}
+
+/* ==============================================
+   Responsive para la Sección de Inicio
+   =============================================== */
+@media (max-width: 768px) {
+    .hero-title {
+        font-size: 36px;
+    }
+    
+    .hero-subtitle {
+        font-size: 16px;
+    }
+    
+    .hero-content {
+        text-align: center; /* Centra el contenido en tablets y móviles */
+    }
+    
+    .hero-buttons {
+        justify-content: center;
+    }
+}
+
+@media (max-width: 480px) {
+    .hero-buttons {
+        flex-direction: column; /* Botones uno encima del otro en pantallas muy pequeñas */
+        width: 100%;
+    }
+    
+    .btn-hero-primary, 
+    .btn-hero-secondary {
+        text-align: center;
+        width: 100%;
+        box-sizing: border-box;
+    }
+}

@@ -1,0 +1,130 @@
+/* Estilos Generales del Footer */
+.main-footer {
+    background-color: #1a1a1a; /* Gris oscuro de fondo */
+    color: #cccccc; /* Gris claro para el texto */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    padding: 40px 0 20px 0;
+}
+
+.footer-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+/* Columnas del Footer */
+.footer-section {
+    flex: 1;
+    min-width: 250px;
+}
+
+/* Secciones de Títulos */
+.footer-section h3 {
+    color: #ffffff;
+    font-size: 18px;
+    margin-bottom: 20px;
+    position: relative;
+}
+
+/* Línea decorativa roja debajo de los títulos */
+.footer-section h3::after {
+    content: '';
+    display: block;
+    width: 40px;
+    height: 2px;
+    background-color: #e50914; /* Rojo de acento */
+    margin-top: 8px;
+}
+
+/* Logo */
+.footer-logo {
+    color: #ffffff;
+    margin-bottom: 15px;
+    font-size: 24px;
+}
+
+.footer-logo span {
+    color: #e50914; /* Detalle en rojo para el logo */
+}
+
+/* Enlaces */
+.footer-section ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-section ul li {
+    margin-bottom: 10px;
+}
+
+.footer-section ul li a {
+    color: #aaaaaa;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+/* Efecto Hover en los enlaces (cambio a rojo) */
+.footer-section ul li a:hover {
+    color: #e50914;
+    padding-left: 5px; /* Pequeño efecto de desplazamiento */
+}
+
+/* Formulario de Suscripción */
+.newsletter-form {
+    display: flex;
+    margin-top: 15px;
+}
+
+.newsletter-form input[type="email"] {
+    flex: 1;
+    padding: 10px;
+    border: 1px solid #333333;
+    background-color: #2b2b2b;
+    color: #ffffff;
+    border-radius: 4px 0 0 4px;
+    outline: none;
+}
+
+.newsletter-form button {
+    background-color: #e50914; /* Botón Rojo */
+    color: #ffffff;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 0 4px 4px 0;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.newsletter-form button:hover {
+    background-color: #b20710; /* Rojo más oscuro al pasar el cursor */
+}
+
+/* Barra inferior de Copyright */
+.footer-bottom {
+    background-color: #111111; /* Gris aún más oscuro */
+    text-align: center;
+    padding: 20px 0;
+    margin-top: 40px;
+    font-size: 14px;
+    border-top: 1px solid #252525;
+}
+
+.footer-bottom p {
+    margin: 0;
+    color: #777777;
+}
+
+/* Responsive: Ajustes para pantallas pequeñas */
+@media (max-width: 768px) {
+    .footer-container {
+        flex-direction: column;
+    }
+    
+    .footer-section {
+        margin-bottom: 20px;
+    }
+}

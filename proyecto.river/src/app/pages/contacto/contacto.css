@@ -1,0 +1,69 @@
+/* Estilos del Formulario de Contacto en el Footer */
+.footer-contact {
+    flex: 1.2; /* Le damos un poco más de espacio de ancho al formulario */
+    min-width: 280px;
+}
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px; /* Espacio entre campos */
+    margin-top: 15px;
+}
+
+.form-group {
+    width: 100%;
+}
+
+/* Estilos para el Input de Nombre y el Textarea de Mensaje */
+.contact-form input[type="text"],
+.contact-form textarea {
+    width: 100%;
+    padding: 12px;
+    background-color: #2b2b2b; /* Gris de los campos */
+    border: 1px solid #333333;
+    border-radius: 4px;
+    color: #ffffff;
+    font-family: inherit;
+    font-size: 14px;
+    outline: none;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+    box-sizing: border-box; /* Evita que se deformen con el padding */
+}
+
+/* Evita que el usuario estire el cuadro de texto de forma extraña */
+.contact-form textarea {
+    resize: vertical;
+}
+
+/* Efecto cuando el usuario hace clic para escribir (Focus) */
+.contact-form input[type="text"]:focus,
+.contact-form textarea:focus {
+    border-color: #e50914; /* Borde rojo */
+    box-shadow: 0 0 5px rgba(229, 9, 20, 0.3); /* Resplandor rojo suave */
+}
+
+/* Botón de Enviar Mensaje */
+.btn-submit {
+    background-color: #e50914; /* Fondo Rojo */
+    color: #ffffff;
+    border: none;
+    padding: 12px 20px;
+    font-size: 15px;
+    font-weight: 600;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    align-self: flex-start; /* Hace que el botón ocupe solo su texto y no todo el ancho */
+}
+
+.btn-submit:hover {
+    background-color: #b20710; /* Rojo más oscuro al pasar el cursor */
+}
+
+/* Ajuste responsivo para el botón en móviles */
+@media (max-width: 480px) {
+    .btn-submit {
+        width: 100%; /* El botón ocupa todo el ancho solo en pantallas pequeñas */
+    }
+}

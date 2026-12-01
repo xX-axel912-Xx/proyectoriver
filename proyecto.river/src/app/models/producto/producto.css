@@ -1,0 +1,99 @@
+/* Sección Principal */
+.main-content {
+    background-color: #111111; /* Gris de fondo más oscuro para contrastar con las tarjetas */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    padding: 60px 0;
+    min-height: calc(100vh - 70px - 350px); /* Asegura que ocupe el alto de la pantalla entre navbar y footer */
+}
+
+.content-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Título de la sección */
+.main-title {
+    color: #ffffff;
+    font-size: 32px;
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.main-title span {
+    color: #e50914; /* Detalle en rojo */
+}
+
+/* Sistema de Rejilla (Grid de 3 columnas en escritorio) */
+.grid-gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+}
+
+/* Tarjeta / Cuadro Individual */
+.gallery-item {
+    background-color: #1a1a1a; /* Tarjeta en gris intermedio */
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+    border: 1px solid #252525;
+    transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+/* Contenedor de la Imagen (para recortar el zoom) */
+.image-wrapper {
+    width: 100%;
+    height: 220px;
+    overflow: hidden;
+    background-color: #2b2b2b; /* Fondo por si la imagen tarda en cargar */
+}
+
+.image-wrapper img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Evita que la imagen se deforme */
+    transition: transform 0.4s ease;
+}
+
+/* Textos dentro de la tarjeta */
+.item-info {
+    padding: 20px;
+}
+
+.item-info h3 {
+    color: #ffffff;
+    margin: 0 0 10px 0;
+    font-size: 20px;
+    transition: color 0.3s ease;
+}
+
+.item-info p {
+    color: #aaaaaa;
+    font-size: 14px;
+    line-height: 1.5;
+    margin: 0;
+}
+
+/* ===================================================
+   Efectos Hover (Al pasar el ratón por encima)
+   =================================================== */
+.gallery-item:hover {
+    transform: translateY(-5px); /* La tarjeta sube ligeramente */
+    border-color: #e50914; /* El borde cambia a rojo */
+}
+
+.gallery-item:hover .image-wrapper img {
+    transform: scale(1.08); /* Zoom suave a la imagen */
+}
+
+.gallery-item:hover .item-info h3 {
+    color: #e50914; /* El título interno cambia a rojo */
+}
+
+/* Responsive: Ajustes para pantallas muy pequeñas */
+@media (max-width: 480px) {
+    .grid-gallery {
+        grid-template-columns: 1fr; /* Una sola columna en móviles pequeños */
+    }
+}

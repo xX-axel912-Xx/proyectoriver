@@ -1,0 +1,17 @@
+<main class="main-content" id="productos">
+  <div class="content-container">
+    <h1 class="main-title">Nuestros <span>Proyectos</span></h1>
+    
+    @if (listaProductos.length > 0) {
+      <div class="grid-gallery">
+        @for (p of listaProductos; track p.id) {
+          <app-producto-card [Productoss]="p"></app-producto-card>
+        }
+      </div>
+    } @else {
+      <div class="no-products-message">
+        <p>No hay productos disponibles por el momento.</p>
+      </div>
+    }
+  </div>
+</main>

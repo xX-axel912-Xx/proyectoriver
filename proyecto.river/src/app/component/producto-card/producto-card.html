@@ -1,0 +1,10 @@
+<div class="gallery-item">
+  <div class="image-wrapper">
+    <img [src]="producto.imagen" [alt]="producto.titulo">
+  </div>
+  <div class="item-info">
+    <h3>{{ producto.titulo }}</h3>
+    <p>{{ producto.descripcion }}</p>
+    <a routerLink="/" fragment="contacto" class="btn-card-contact">Consultar →</a>
+  </div>
+</div>
